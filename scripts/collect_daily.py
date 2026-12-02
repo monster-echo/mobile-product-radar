@@ -16,12 +16,21 @@ def apple(region,kind):
 def hf(kind):
     url="https://huggingface.co/api/"+kind+"?"+urlencode({"sort":"trendingScore","direction":-1,"limit":30})
     return [{"name":x["id"],"likes":x.get("likes"),"downloads":x.get("downloads"),"source_url":"https://huggingface.co/"+("spaces/" if kind=="spaces" else "")+x["id"],"signal":"API trending response"} for x in j(url)]
-def hn():
+def hn(kind="show"):
     base="https://hacker-news.firebaseio.com/v0/"
-    ids=j(base+"showstories.json")[:30]
+    ids=j(base+kind+"stories.json")[:30]
     with ThreadPoolExecutor(max_workers=5) as pool:
         rows=list(pool.map(lambda i:j(base+"item/"+str(i)+".json"),ids))
     return [{"name":x["title"],"post_id":x["id"],"score":x.get("score"),"comments":x.get("descendants"),"published_unix":x.get("time"),"source_url":"https://news.ycombinator.com/item?id="+str(x["id"])} for x in rows if x and not x.get("deleted")]
+def hn_multi(kind="show"):
+    try:
+        rows=hn(kind)
+        if rows:return rows
+    except Exception:
+        pass
+    url="https://hn.algolia.com/api/v1/search_by_date?"+urlencode({"tags":kind+"_hn","hitsPerPage":30})
+    rows=j(url)["hits"]
+    return [{"name":x["title"],"post_id":x["objectID"],"score":x.get("points"),"comments":x.get("num_comments"),"published_unix":x.get("created_at_i"),"source_url":"https://news.ycombinator.com/item?id="+x["objectID"],"collection_url":url} for x in rows if x.get("title") and x.get("objectID")]
 def reddit(sub):
     url=f"https://www.reddit.com/r/{sub}/hot.json?limit=25"
     return [{"post_id":x["data"]["id"],"score":x["data"].get("score"),"comments":x["data"].get("num_comments"),"published_unix":x["data"].get("created_utc"),"source_url":"https://www.reddit.com"+x["data"]["permalink"]} for x in j(url)["data"]["children"] if not x["data"].get("stickied")]
@@ -52,7 +61,7 @@ def android():
     if not rows:raise ValueError("No identifiable chart links")
     return rows
 def main():
-    tasks={**{f"apple_{r}_{k}":lambda r=r,k=k:apple(r,k) for r in ("us","cn") for k in ("apps","games")},"hf_models":lambda:hf("models"),"hf_spaces":lambda:hf("spaces"),"hackernews":hn,"harmony":harmony,"android":android,**{f"reddit_{s}":lambda s=s:reddit(s) for s in ("iosapps","androidapps","SideProject","IndieDev")}}
+    tasks={**{f"apple_{r}_{k}":lambda r=r,k=k:apple(r,k) for r in ("us","cn") for k in ("apps","games")},"hf_models":lambda:hf("models"),"hf_spaces":lambda:hf("spaces"),"hackernews":hn_multi,"hackernews_ask":lambda:hn_multi("ask"),"harmony":harmony,"android":android,**{f"reddit_{s}":lambda s=s:reddit(s) for s in ("iosapps","androidapps","SideProject","IndieDev")}}
     result={"date":DAY,"observed_at":NOW,"status":"unreviewed_observations","sources":{}}
     for name,fn in tasks.items():
         try:
