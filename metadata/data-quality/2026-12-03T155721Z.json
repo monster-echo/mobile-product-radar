@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-03",
+  "snapshot_at": "2026-12-03T15:53:41.142084+00:00",
+  "current_day": true,
+  "datasets": {
+    "apple_us_apps": {
+      "target": 50,
+      "valid": 50,
+      "coverage": 1.0,
+      "source_status": "ok"
+    },
+    "apple_us_games": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "apple_cn_apps": {
+      "target": 50,
+      "valid": 50,
+      "coverage": 1.0,
+      "source_status": "ok"
+    },
+    "apple_cn_games": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "android": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "ok"
+    },
+    "android_games": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "harmony_apps": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "harmony_games": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "harmony_daily": {
+      "target": 50,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "harmony_new": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "harmony_updated": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "reddit_iosapps": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "reddit_androidapps": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "reddit_SideProject": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "reddit_IndieDev": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "unavailable"
+    },
+    "hackernews": {
+      "target": 20,
+      "valid": 30,
+      "coverage": 1,
+      "source_status": "ok"
+    },
+    "hackernews_ask": {
+      "target": 20,
+      "valid": 18,
+      "coverage": 0.9,
+      "source_status": "ok"
+    },
+    "hf_models": {
+      "target": 30,
+      "valid": 30,
+      "coverage": 1.0,
+      "source_status": "ok"
+    },
+    "hf_spaces": {
+      "target": 30,
+      "valid": 30,
+      "coverage": 1.0,
+      "source_status": "ok"
+    },
+    "producthunt": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "github_trending": {
+      "target": 20,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "google_trends": {
+      "target": 10,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "tiktok_ads": {
+      "target": 10,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "meta_ads": {
+      "target": 10,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "indiehackers": {
+      "target": 10,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    },
+    "steamdb": {
+      "target": 10,
+      "valid": 0,
+      "coverage": 0.0,
+      "source_status": "missing"
+    }
+  },
+  "scores": {
+    "coverage": 6.81,
+    "freshness": 0,
+    "provenance": 0,
+    "accuracy": 0,
+    "profiles": 0
+  },
+  "total": 6.81,
+  "status": "needs_attention",
+  "limitations": [
+    "Only structural coverage measured; other dimensions require independent evidence.",
+    "No publication approval."
+  ]
+}
