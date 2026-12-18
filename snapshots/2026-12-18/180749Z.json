@@ -1,0 +1,2801 @@
+{
+  "date": "2026-12-18",
+  "observed_at": "2026-12-18T18:07:49.665756+00:00",
+  "status": "unreviewed_observations",
+  "sources": {
+    "apple_us_apps": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "frenzy - friends only",
+          "product_id": "ios:6753807741",
+          "developer": "Fire Apps Ltd",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/3f/fb/263ffb29-f10a-339b-e675-9e47eb48122c/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+          "release_date": "2025-12-12",
+          "rank": 1,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Muse from Meta",
+          "product_id": "ios:6760173601",
+          "developer": "Meta Platforms, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/3e/5e/6c3e5e1d-0423-28a3-8e79-00592ceb3a00/HatchAppIconPublic-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+          "release_date": "2026-09-08",
+          "rank": 2,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "TikTok Pro - Events",
+          "product_id": "ios:6741796873",
+          "developer": "TikTok Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/d0/2c/b7d02cfc-c363-be20-e473-097401eddc26/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873",
+          "release_date": "2026-06-03",
+          "rank": 3,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "ChatGPT",
+          "product_id": "ios:6448311069",
+          "developer": "OpenAI OpCo, LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+          "release_date": "2023-05-18",
+          "rank": 4,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Claude by Anthropic",
+          "product_id": "ios:6473753684",
+          "developer": "Anthropic PBC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/1b/0a/f21b0af5-031b-1505-3213-3c0e53354ed8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+          "release_date": "2024-05-01",
+          "rank": 5,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Trump Accounts: Official App",
+          "product_id": "ios:6767364919",
+          "developer": "U.S. Department of the Treasury",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/e2/29/4ae229c9-3063-0d72-134e-6896941b4e69/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+          "release_date": "2026-05-27",
+          "rank": 6,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Shop: Track, Pay, Discover",
+          "product_id": "ios:1223471316",
+          "developer": "Shopify Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/27/e0/8b27e0d6-4211-2af4-39e6-edf62c445cd9/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316",
+          "release_date": "2017-11-16",
+          "rank": 7,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Vinted: Pre-loved marketplace",
+          "product_id": "ios:632064380",
+          "developer": "Vinted Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/e1/6d/4ee16dce-22c8-780b-af2f-9e4a63ff2734/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
+          "release_date": "2013-04-11",
+          "rank": 8,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "PineDrama - Short Dramas",
+          "product_id": "ios:6754134922",
+          "developer": "TikTok Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/09/80/710980fc-296d-0c8f-5f98-46ccd34c2f65/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
+          "release_date": "2025-12-23",
+          "rank": 9,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Google Gemini",
+          "product_id": "ios:6477489729",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/ff/21/fdff21b4-b14d-f50b-98c8-e8118f6536e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+          "release_date": "2024-11-13",
+          "rank": 10,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "CapCut: Video & Photo Editor",
+          "product_id": "ios:1500855883",
+          "developer": "Bytedance Pte. Ltd",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/5d/1c/725d1c54-a7c4-931a-8728-b78120a643d2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883",
+          "release_date": "2020-04-14",
+          "rank": 11,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "TikTok - Videos, Shop & LIVE",
+          "product_id": "ios:835599320",
+          "developer": "TikTok Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320",
+          "release_date": "2014-04-02",
+          "rank": 12,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Google",
+          "product_id": "ios:284815942",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/google/id284815942",
+          "release_date": "2019-02-12",
+          "rank": 13,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "WhatsApp",
+          "product_id": "ios:310633997",
+          "developer": "WhatsApp Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/2f/43/232f435a-134a-6d3c-19c4-89b50bf25852/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/whatsapp/id310633997",
+          "release_date": "2009-05-04",
+          "rank": 14,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Gmail - Email by Google",
+          "product_id": "ios:422689480",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/97/1ce897e9-f41e-1997-be2c-7e59182a76ea/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480",
+          "release_date": "2011-11-02",
+          "rank": 15,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Capital One Shopping: Save Now",
+          "product_id": "ios:1089294040",
+          "developer": "Wikibuy, LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/fe/04/e0fe040c-a564-5942-03e6-4b45ebf2077e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/capital-one-shopping-save-now/id1089294040",
+          "release_date": "2016-09-04",
+          "rank": 16,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Instagram",
+          "product_id": "ios:389801252",
+          "developer": "Instagram, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/15/ca/1b15ca99-146f-2c38-6670-7c7d6ae91f5b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/instagram/id389801252",
+          "release_date": "2010-10-06",
+          "rank": 17,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "BlinkDrama - HD Short Dramas",
+          "product_id": "ios:6768593043",
+          "developer": "Atlas Ventures Culture & Technology Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/c7/ed/7bc7ed36-277e-3b36-f54a-fb06f53b9af2/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043",
+          "release_date": "2026-05-29",
+          "rank": 18,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "YouTube",
+          "product_id": "ios:544007664",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/youtube/id544007664",
+          "release_date": "2012-09-11",
+          "rank": 19,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Google Chrome",
+          "product_id": "ios:535886823",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/73/13/9d73139c-5b2b-1196-dfb9-29c1defe095e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/google-chrome/id535886823",
+          "release_date": "2012-06-28",
+          "rank": 20,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Threads",
+          "product_id": "ios:6446901002",
+          "developer": "Instagram, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/39/5f/42395f1e-b9ea-7d8f-6795-35f45885f59c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/threads/id6446901002",
+          "release_date": "2023-07-05",
+          "rank": 21,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Facebook",
+          "product_id": "ios:284882215",
+          "developer": "Meta Platforms, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/3b/aa/e53baaed-2cb9-2fea-c17c-44ae9755e437/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/facebook/id284882215",
+          "release_date": "2019-02-05",
+          "rank": 22,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Telegram Messenger",
+          "product_id": "ios:686449807",
+          "developer": "Telegram FZ-LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/telegram-messenger/id686449807",
+          "release_date": "2013-08-14",
+          "rank": 23,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Google Maps",
+          "product_id": "ios:585027354",
+          "developer": "Google",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/e9/65/c6e9659d-5554-35a8-5b67-d500214c93c3/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/google-maps/id585027354",
+          "release_date": "2012-12-13",
+          "rank": 24,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "X",
+          "product_id": "ios:333903271",
+          "developer": "X Corp.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8f/2f/e48f2fcc-d17c-0f27-1cb0-dec11d4cf809/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/x/id333903271",
+          "release_date": "2009-10-09",
+          "rank": 25,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Walmart: Shopping & Savings",
+          "product_id": "ios:338137227",
+          "developer": "Walmart",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/23/80/842380a0-b7da-8a5f-2865-b1a2248df91c/AppIconHolidays-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+          "release_date": "2009-11-02",
+          "rank": 26,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Whatnot: Shop, Sell, Connect",
+          "product_id": "ios:1488269261",
+          "developer": "Whatnot Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/aa/fa/daaafa19-591d-e943-1920-bfcab1232ced/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261",
+          "release_date": "2019-12-06",
+          "rank": 27,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Amazon Prime Video",
+          "product_id": "ios:545519333",
+          "developer": "AMZN Mobile LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/40/2a/72402a2e-2d1c-3fdc-8df0-cf763901294a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
+          "release_date": "2012-07-31",
+          "rank": 28,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Microsoft Authenticator",
+          "product_id": "ios:983156458",
+          "developer": "Microsoft Corporation",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/3c/cc/023cccfc-63e1-776d-f7d6-af8ac47e3353/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/microsoft-authenticator/id983156458",
+          "release_date": "2015-05-30",
+          "rank": 29,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Spotify: Music and Podcasts",
+          "product_id": "ios:324684580",
+          "developer": "Spotify",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
+          "release_date": "2011-07-14",
+          "rank": 30,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Netflix Game Controller",
+          "product_id": "ios:6447582581",
+          "developer": "Netflix, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/27/cf/5027cffb-9e65-52c1-b04d-334beae082f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
+          "release_date": "2023-08-07",
+          "rank": 31,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Claude Duet by Anthropic",
+          "product_id": "ios:6803276000",
+          "developer": "Anthropic PBC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/00/e2/1b00e236-b7b9-b51c-86a8-b19ebd5bcb81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/claude-duet-by-anthropic/id6803276000",
+          "release_date": "2026-10-26",
+          "rank": 32,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Amazon Shopping",
+          "product_id": "ios:297606951",
+          "developer": "AMZN Mobile LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/8d/03/138d03ef-29a4-12f2-8ecb-02b84466b6cf/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/amazon-shopping/id297606951",
+          "release_date": "2008-12-03",
+          "rank": 33,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Reddit",
+          "product_id": "ios:1064216828",
+          "developer": "REDDIT, INC.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/reddit/id1064216828",
+          "release_date": "2016-04-07",
+          "rank": 34,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Temu: Shop Like a Billionaire",
+          "product_id": "ios:1641486558",
+          "developer": "Temu",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/27/8f/d3278ff0-b27d-e0b0-1e35-e94ab48ac37f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558",
+          "release_date": "2022-08-31",
+          "rank": 35,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "DFAS myPay",
+          "product_id": "ios:6800382207",
+          "developer": "Defense Finance & Accounting Service",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/57/49/375749e0-f4b9-b6eb-fb8a-fe60a6f23251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+          "release_date": "2026-12-05",
+          "rank": 36,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Capital One Mobile",
+          "product_id": "ios:407558537",
+          "developer": "Capital One",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/7a/08/fb7a0802-e50e-4d97-3585-41081047b065/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/capital-one-mobile/id407558537",
+          "release_date": "2010-12-13",
+          "rank": 37,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Snapchat",
+          "product_id": "ios:447188370",
+          "developer": "Snap, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/ea/db/01eadb75-dc27-1b59-eebc-0971f56400af/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/snapchat/id447188370",
+          "release_date": "2011-07-13",
+          "rank": 38,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Kalshi: Trade Sports & Events",
+          "product_id": "ios:1632713844",
+          "developer": "KalshiEX LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/9a/b0/b89ab0e2-d8d7-b7ca-388d-0289f42626a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/kalshi-trade-sports-events/id1632713844",
+          "release_date": "2022-09-16",
+          "rank": 39,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "DoorDash: Food, Grocery, More",
+          "product_id": "ios:719972451",
+          "developer": "DoorDash, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/1a/e4/ad1ae464-b522-cc08-6b52-eed301c8d23e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451",
+          "release_date": "2013-10-10",
+          "rank": 40,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Uber - Rides, Eats, Hotels",
+          "product_id": "ios:368677368",
+          "developer": "Uber Technologies, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/6c/d4/d36cd42b-b8be-1228-2ab4-e5593ca8ab8f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368",
+          "release_date": "2010-05-21",
+          "rank": 41,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "PayPal - Pay, Send, Save",
+          "product_id": "ios:283646709",
+          "developer": "PayPal, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/95/68/66956867-8531-3abf-5f47-f69c07b70289/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/paypal-pay-send-save/id283646709",
+          "release_date": "2019-02-03",
+          "rank": 42,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Cash App",
+          "product_id": "ios:711923939",
+          "developer": "Block, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/d9/4a/9dd94a3d-0860-c08a-8700-834943a7d9e6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/cash-app/id711923939",
+          "release_date": "2013-10-16",
+          "rank": 43,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Depop - Buy & Sell Clothes",
+          "product_id": "ios:518684914",
+          "developer": "Depop Ltd",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/54/5b/c3545b91-4469-55b8-1f1b-d50bf576b88a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/depop-buy-sell-clothes/id518684914",
+          "release_date": "2012-08-01",
+          "rank": 44,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Target: Shop. Style. Save.",
+          "product_id": "ios:297430070",
+          "developer": "Target",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/36/51/0e365168-537a-6c36-29fc-f5faed8b810b/2026_Holiday_AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/target-shop-style-save/id297430070",
+          "release_date": "2008-11-25",
+          "rank": 45,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "DealSeek: Coupons & Discounts",
+          "product_id": "ios:6745274862",
+          "developer": "DealSeek LLC",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/bb/3c/8abb3cfe-7a5a-9f6f-2604-6f9fe27fa02a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/dealseek-coupons-discounts/id6745274862",
+          "release_date": "2025-06-19",
+          "rank": 46,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Grok",
+          "product_id": "ios:6670324846",
+          "developer": "X Corp.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/08/49/790849c8-5fc2-2e63-83b1-75046922cdfa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/grok/id6670324846",
+          "release_date": "2025-01-08",
+          "rank": 47,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Koupon: Promo Codes & Deals",
+          "product_id": "ios:6472232952",
+          "developer": "Koupon Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/80/df/ca80dfe4-7838-39bd-6bc8-7020d5e004b8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/koupon-promo-codes-deals/id6472232952",
+          "release_date": "2023-11-29",
+          "rank": 48,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "FreeDrama: Watch Short Stories",
+          "product_id": "ios:6768240254",
+          "developer": "Kuku Technologies Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/a4/24/69a4247d-8d27-765e-5f8f-e205d8227694/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/freedrama-watch-short-stories/id6768240254",
+          "release_date": "2026-06-14",
+          "rank": 49,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "Pinterest",
+          "product_id": "ios:429047995",
+          "developer": "Pinterest, Inc.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/95/35/b79535c4-01a2-ab9d-db28-b17440a59f18/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/us/app/pinterest/id429047995",
+          "release_date": "2011-04-28",
+          "rank": 50,
+          "region": "US",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/us/apps/top-free/50/apps.json"
+        }
+      ]
+    },
+    "apple_us_games": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    },
+    "apple_cn_apps": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "抖音商城-下单返积分、退货包运费",
+          "product_id": "ios:1485191072",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/fa/d6/0bfad66c-c238-8478-410a-f727d270efa7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072",
+          "release_date": "2019-11-08",
+          "rank": 1,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "红果漫剧 - 热门精彩漫剧",
+          "product_id": "ios:6745890963",
+          "developer": "Hainan Yuyue Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/8d/86/a08d8656-d931-3208-7be0-70ccfd92d8b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7-%E7%83%AD%E9%97%A8%E7%B2%BE%E5%BD%A9%E6%BC%AB%E5%89%A7/id6745890963",
+          "release_date": "2025-12-08",
+          "rank": 2,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "千问 - 阿里AI助手",
+          "product_id": "ios:6466733523",
+          "developer": "Shanghai Zhixin Puhui Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/82/a4/6d82a4b1-7c71-6700-4afd-8b323b2de3d4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523",
+          "release_date": "2023-10-31",
+          "rank": 3,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "国家网络身份认证",
+          "product_id": "ios:1588080869",
+          "developer": "中华人民共和国公安部",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/3b/fe/243bfe52-46d1-9f10-26ae-56c5c44df255/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%9B%BD%E5%AE%B6%E7%BD%91%E7%BB%9C%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81/id1588080869",
+          "release_date": "2023-06-27",
+          "rank": 4,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "红果短剧 - 好内容多品类随心看",
+          "product_id": "ios:6451407032",
+          "developer": "Beijing Bimo Liuxiang Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/91/7d/8d917dc9-5788-64b1-1582-a7daf575318e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7-%E5%A5%BD%E5%86%85%E5%AE%B9%E5%A4%9A%E5%93%81%E7%B1%BB%E9%9A%8F%E5%BF%83%E7%9C%8B/id6451407032",
+          "release_date": "2023-08-13",
+          "rank": 5,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "豆包 - 生活工作 AI 助手",
+          "product_id": "ios:6459478672",
+          "developer": "Beijing Chuntian Zhiyun Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/84/b5/a584b5cd-f4ad-90b7-6c9f-670ff2b7e8a2/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E8%B1%86%E5%8C%85-%E7%94%9F%E6%B4%BB%E5%B7%A5%E4%BD%9C-ai-%E5%8A%A9%E6%89%8B/id6459478672",
+          "release_date": "2023-08-24",
+          "rank": 6,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "汽水音乐 - 随时听好歌",
+          "product_id": "ios:1605585211",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/2a/26/322a26b0-80de-fe3f-04b8-8d1beac10833/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-%E9%9A%8F%E6%97%B6%E5%90%AC%E5%A5%BD%E6%AD%8C/id1605585211",
+          "release_date": "2022-03-03",
+          "rank": 7,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "WorkBuddy - AI 办公我帮你",
+          "product_id": "ios:6761374913",
+          "developer": "Tencent Technology (Shanghai) Company Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/cc/66/0acc6642-17e8-34f0-4d92-37caab680716/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/workbuddy-ai-%E5%8A%9E%E5%85%AC%E6%88%91%E5%B8%AE%E4%BD%A0/id6761374913",
+          "release_date": "2026-05-20",
+          "rank": 8,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "电子税务局",
+          "product_id": "ios:6468941332",
+          "developer": "State Administration of Taxation",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/8b/ea/188bea3d-07de-0940-a8ce-95dcb13eea8d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%94%B5%E5%AD%90%E7%A8%8E%E5%8A%A1%E5%B1%80/id6468941332",
+          "release_date": "2024-04-27",
+          "rank": 9,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "剪映 - 抖音官方AI创作神器",
+          "product_id": "ios:1458072671",
+          "developer": "深圳市脸萌科技有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/10/07/1910070b-56f5-a293-72aa-6253080cdbf7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671",
+          "release_date": "2019-05-21",
+          "rank": 10,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "多闪",
+          "product_id": "ios:1435602536",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/19/33/3c1933d7-256d-8ca0-1b01-62c0bf0f5ffc/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%A4%9A%E9%97%AA/id1435602536",
+          "release_date": "2018-10-06",
+          "rank": 11,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "中国移动（手机营业厅）",
+          "product_id": "ios:583700738",
+          "developer": "中移在线",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/b1/2b/6cb12b04-241d-1b2b-83b9-a73d04ff5200/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E6%89%8B%E6%9C%BA%E8%90%A5%E4%B8%9A%E5%8E%85/id583700738",
+          "release_date": "2012-12-20",
+          "rank": 12,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
+          "product_id": "ios:554499054",
+          "developer": "滴滴出行(北京)网络平台技术有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/48/11/bf481140-f21a-9e90-a7fb-ad91708c6626/AppIcon_default-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054",
+          "release_date": "2012-10-02",
+          "rank": 13,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "个人所得税",
+          "product_id": "ios:1436002627",
+          "developer": "State Administration of Taxation",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/15/0b/54150bd8-7ae2-083e-14c1-1e791f066ef8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%B8%AA%E4%BA%BA%E6%89%80%E5%BE%97%E7%A8%8E/id1436002627",
+          "release_date": "2018-10-24",
+          "rank": 14,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "云闪付-银行业统一移动支付App",
+          "product_id": "ios:600273928",
+          "developer": "中国银联",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/d7/55/8bd755fd-003b-d781-8ffe-cda5bf5a3440/AppIcon-0-1x_U007ephone-0-1-0-sRGB-85-220-0.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%BA%91%E9%97%AA%E4%BB%98-%E9%93%B6%E8%A1%8C%E4%B8%9A%E7%BB%9F%E4%B8%80%E7%A7%BB%E5%8A%A8%E6%94%AF%E4%BB%98app/id600273928",
+          "release_date": "2013-03-05",
+          "rank": 15,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "抖省省 - 抖音官方团购平台",
+          "product_id": "ios:6756863766",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/ec/c5/91ecc541-eea5-df8c-d2f5-a286e0f5de6e/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%8A%96%E7%9C%81%E7%9C%81-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9%E5%9B%A2%E8%B4%AD%E5%B9%B3%E5%8F%B0/id6756863766",
+          "release_date": "2026-02-10",
+          "rank": 16,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "闲鱼 - 上闲鱼，赚一笔 !",
+          "product_id": "ios:510909506",
+          "developer": "浙江阿里巴巴闲鱼网络科技有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/20/fa/d020fad5-064c-42f9-3381-ad2481e05b79/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E9%97%B2%E9%B1%BC-%E4%B8%8A%E9%97%B2%E9%B1%BC-%E8%B5%9A%E4%B8%80%E7%AC%94/id510909506",
+          "release_date": "2012-04-13",
+          "rank": 17,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "铁路12306",
+          "product_id": "ios:564818797",
+          "developer": "中国铁道科学研究院集团有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/05/62/ad056221-9f87-c034-ce27-00c21a921bf3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E9%93%81%E8%B7%AF12306/id564818797",
+          "release_date": "2013-09-30",
+          "rank": 18,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "京东-又好又便宜",
+          "product_id": "ios:414245413",
+          "developer": "Beijing Jingdong Century Trading Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/22/0b/aa220b2c-8222-cce8-2101-b743dcf9cda2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%BA%AC%E4%B8%9C-%E5%8F%88%E5%A5%BD%E5%8F%88%E4%BE%BF%E5%AE%9C/id414245413",
+          "release_date": "2011-01-31",
+          "rank": 19,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "腾讯会议-多人实时视频会议软件",
+          "product_id": "ios:1484048379",
+          "developer": "Tencent Technology (Shanghai) Company Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/ee/5b/adee5b6e-755a-83be-2a58-fe0877852894/AppIcon-Release-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379",
+          "release_date": "2019-12-23",
+          "rank": 20,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "人人抢先剧场-抢先看美剧韩剧精彩高清视频",
+          "product_id": "ios:6806899540",
+          "developer": "晖 程",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/a2/3c/daa23cd0-b1f6-e354-0174-23bf46a60d75/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%BA%BA%E4%BA%BA%E6%8A%A2%E5%85%88%E5%89%A7%E5%9C%BA-%E6%8A%A2%E5%85%88%E7%9C%8B%E7%BE%8E%E5%89%A7%E9%9F%A9%E5%89%A7%E7%B2%BE%E5%BD%A9%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91/id6806899540",
+          "release_date": "2026-11-11",
+          "rank": 21,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "同程旅行-订酒店机票火车票,低价打车",
+          "product_id": "ios:475966832",
+          "developer": "Tongcheng Network Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/d0/22/bad022ff-6ee5-d912-3d4f-74069c714936/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%90%8C%E7%A8%8B%E6%97%85%E8%A1%8C-%E8%AE%A2%E9%85%92%E5%BA%97%E6%9C%BA%E7%A5%A8%E7%81%AB%E8%BD%A6%E7%A5%A8-%E4%BD%8E%E4%BB%B7%E6%89%93%E8%BD%A6/id475966832",
+          "release_date": "2011-11-04",
+          "rank": 22,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "夸克-AI旗舰应用",
+          "product_id": "ios:1160172628",
+          "developer": "广州市动悦信息技术有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/2a/e3/af2ae370-1138-86f3-74a4-67e61ff2e9b9/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%A4%B8%E5%85%8B-ai%E6%97%97%E8%88%B0%E5%BA%94%E7%94%A8/id1160172628",
+          "release_date": "2016-11-01",
+          "rank": 23,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "高德地图-高德打车,导航公交地铁出行",
+          "product_id": "ios:461703208",
+          "developer": "AutoNavi Information Technology Co. Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/39/31/3039318e-fee6-e267-7ebf-3d5e87beb129/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-%E9%AB%98%E5%BE%B7%E6%89%93%E8%BD%A6-%E5%AF%BC%E8%88%AA%E5%85%AC%E4%BA%A4%E5%9C%B0%E9%93%81%E5%87%BA%E8%A1%8C/id461703208",
+          "release_date": "2011-09-08",
+          "rank": 24,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "阿里巴巴(1688)-货源批发采购进货市场",
+          "product_id": "ios:507097717",
+          "developer": "杭州阿里巴巴广告有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/b0/c5/4fb0c5eb-433d-cb1c-168e-0129aa8af052/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4-1688-%E8%B4%A7%E6%BA%90%E6%89%B9%E5%8F%91%E9%87%87%E8%B4%AD%E8%BF%9B%E8%B4%A7%E5%B8%82%E5%9C%BA/id507097717",
+          "release_date": "2012-03-09",
+          "rank": 25,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "中国农业银行",
+          "product_id": "ios:515651240",
+          "developer": "中国农业银行",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/1f/68/141f68e4-112d-40de-0e7a-d1c188d0ce41/AppIcon-Release-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%B8%9A%E9%93%B6%E8%A1%8C/id515651240",
+          "release_date": "2012-04-11",
+          "rank": 26,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "美团-问美团，都安排",
+          "product_id": "ios:423084029",
+          "developer": "美团",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/a7/7a/8da77abf-ab16-05f2-9968-4664e0376795/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%A2-%E9%97%AE%E7%BE%8E%E5%9B%A2-%E9%83%BD%E5%AE%89%E6%8E%92/id423084029",
+          "release_date": "2011-03-13",
+          "rank": 27,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "扫描全能王-手机扫描仪 & PDF图片转文字",
+          "product_id": "ios:388627783",
+          "developer": "INTSIG Information Co., Ltd",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/40/87/e04087eb-8f95-e49c-0769-8b4fe4a6bb51/AppIconLite-0-0-1x_U007ephone-0-6-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B-%E6%89%8B%E6%9C%BA%E6%89%AB%E6%8F%8F%E4%BB%AA-pdf%E5%9B%BE%E7%89%87%E8%BD%AC%E6%96%87%E5%AD%97/id388627783",
+          "release_date": "2010-08-28",
+          "rank": 28,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "交管12123",
+          "product_id": "ios:1039727169",
+          "developer": "公安部交通管理科学研究所",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/89/9f/14899f3b-f775-7ef3-0e17-7dd3c7a9bc9e/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%BA%A4%E7%AE%A112123/id1039727169",
+          "release_date": "2016-01-24",
+          "rank": 29,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "百度网盘",
+          "product_id": "ios:547166701",
+          "developer": "Beijing Duyou Science and Technology Co.,Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/b6/41/6bb6418b-c0e1-9dc3-ec89-ea8ad9d80b67/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701",
+          "release_date": "2012-09-18",
+          "rank": 30,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "迅雷-高速传输,网盘,4K原画",
+          "product_id": "ios:1503466530",
+          "developer": "深圳市迅雷网络技术有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/37/66/50376622-f49c-ec32-2eb2-16d7f6f89ecc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E8%BF%85%E9%9B%B7-%E9%AB%98%E9%80%9F%E4%BC%A0%E8%BE%93-%E7%BD%91%E7%9B%98-4k%E5%8E%9F%E7%94%BB/id1503466530",
+          "release_date": "2020-06-22",
+          "rank": 31,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "支付宝-你的AI生活伙伴",
+          "product_id": "ios:333206289",
+          "developer": "Alipay (Hangzhou) Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/27/e7/fa27e73b-bf39-97d0-f6c4-938ccf350c46/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%94%AF%E4%BB%98%E5%AE%9D-%E4%BD%A0%E7%9A%84ai%E7%94%9F%E6%B4%BB%E4%BC%99%E4%BC%B4/id333206289",
+          "release_date": "2009-10-15",
+          "rank": 32,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "得物 - 得到美好事物",
+          "product_id": "ios:1012871328",
+          "developer": "Shanghai Dewu Information Group Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/e6/cb/17e6cb35-a597-4c80-16e6-ff6d84190bd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328",
+          "release_date": "2015-07-24",
+          "rank": 33,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "抖音",
+          "product_id": "ios:1142110895",
+          "developer": "Beijing Douyin Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/47/1a/4f471a17-dc88-2e51-0155-071935b78b70/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3/id1142110895",
+          "release_date": "2016-09-26",
+          "rank": 34,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "中国电信-全国统一官方服务平台",
+          "product_id": "ios:513836029",
+          "developer": "CHINA TELECOM Corporation Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/8b/a7/cd8ba720-a9b2-6d93-668d-6cf2b111372d/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E7%94%B5%E4%BF%A1-%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%AE%98%E6%96%B9%E6%9C%8D%E5%8A%A1%E5%B9%B3%E5%8F%B0/id513836029",
+          "release_date": "2012-07-17",
+          "rank": 35,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "哔哩哔哩-弹幕番剧直播高清视频",
+          "product_id": "ios:736536022",
+          "developer": "bilibili",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/d4/f6/61d4f6d8-f0a5-54ff-676b-86d11a9c4ce1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E5%BC%B9%E5%B9%95%E7%95%AA%E5%89%A7%E7%9B%B4%E6%92%AD%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91/id736536022",
+          "release_date": "2013-11-09",
+          "rank": 36,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "小红书 - 你的生活兴趣社区",
+          "product_id": "ios:741292507",
+          "developer": "Xingin",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/a2/ce/0ea2ce2b-7b2d-2997-db73-533a586266ef/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%BD%A0%E7%9A%84%E7%94%9F%E6%B4%BB%E5%85%B4%E8%B6%A3%E7%A4%BE%E5%8C%BA/id741292507",
+          "release_date": "2013-12-05",
+          "rank": 37,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "拼多多 - 多多买菜，百亿补贴",
+          "product_id": "ios:1044283059",
+          "developer": "上海寻梦信息技术有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/59/ef/8759ef70-c24c-7779-dc29-56e3768f8ebf/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%8B%BC%E5%A4%9A%E5%A4%9A-%E5%A4%9A%E5%A4%9A%E4%B9%B0%E8%8F%9C-%E7%99%BE%E4%BA%BF%E8%A1%A5%E8%B4%B4/id1044283059",
+          "release_date": "2015-10-29",
+          "rank": 38,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "醒图 - 全能修图神器",
+          "product_id": "ios:1500526240",
+          "developer": "深圳市脸萌科技有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/07/ff/4b07fff0-4d78-44ea-5bb7-379b88e914b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E9%86%92%E5%9B%BE-%E5%85%A8%E8%83%BD%E4%BF%AE%E5%9B%BE%E7%A5%9E%E5%99%A8/id1500526240",
+          "release_date": "2020-03-03",
+          "rank": 39,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "淘宝-双旦礼遇季！",
+          "product_id": "ios:387682726",
+          "developer": "浙江淘宝网络有限公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/c7/3a/c3c73a01-14c9-650a-1a47-98baecef9801/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D-%E5%8F%8C%E6%97%A6%E7%A4%BC%E9%81%87%E5%AD%A3/id387682726",
+          "release_date": "2010-09-04",
+          "rank": 40,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "快手",
+          "product_id": "ios:440948110",
+          "developer": "Beijing Kwai Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/f6/a5/4bf6a514-8e51-2174-34c3-2fa2ec42f17a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%BF%AB%E6%89%8B/id440948110",
+          "release_date": "2011-07-01",
+          "rank": 41,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "QQ",
+          "product_id": "ios:444934666",
+          "developer": "Tencent Technology (Shenzhen) Company Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/2e/08/692e084a-10e3-e675-5614-53a848afa4ea/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/qq/id444934666",
+          "release_date": "2011-06-23",
+          "rank": 42,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "UC浏览器-随心搜·畅快看",
+          "product_id": "ios:586871187",
+          "developer": "UCWeb Mobile Private Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ec/60/2fec6061-fce4-bbcb-71fa-1f72d7449f8d/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/uc%E6%B5%8F%E8%A7%88%E5%99%A8-%E9%9A%8F%E5%BF%83%E6%90%9C-%E7%95%85%E5%BF%AB%E7%9C%8B/id586871187",
+          "release_date": "2013-01-05",
+          "rank": 43,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "番茄小说 - 热门漫剧全本小说电子书阅读器",
+          "product_id": "ios:1468454200",
+          "developer": "Beijing Zhending Technology Co., Ltd.",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/90/2e/e4902e88-e349-b160-eb76-ce64b91ac762/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-%E7%83%AD%E9%97%A8%E6%BC%AB%E5%89%A7%E5%85%A8%E6%9C%AC%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E9%98%85%E8%AF%BB%E5%99%A8/id1468454200",
+          "release_date": "2019-07-04",
+          "rank": 44,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "微信",
+          "product_id": "ios:414478124",
+          "developer": "WeChat",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%BE%AE%E4%BF%A1/id414478124",
+          "release_date": "2011-01-21",
+          "rank": 45,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "中国工商银行",
+          "product_id": "ios:423514795",
+          "developer": "Industrial and Commercial Bank of China",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/0a/ea/570aea4e-bda6-43b4-a021-644177641544/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C/id423514795",
+          "release_date": "2011-03-25",
+          "rank": 46,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "今日水印相机-时间地点经纬度打卡拍照",
+          "product_id": "ios:1319071502",
+          "developer": "北京小嘿科技有限责任公司",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/32/b7/0632b739-0b40-48dd-86a7-38e2a795d9c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E4%BB%8A%E6%97%A5%E6%B0%B4%E5%8D%B0%E7%9B%B8%E6%9C%BA-%E6%97%B6%E9%97%B4%E5%9C%B0%E7%82%B9%E7%BB%8F%E7%BA%AC%E5%BA%A6%E6%89%93%E5%8D%A1%E6%8B%8D%E7%85%A7/id1319071502",
+          "release_date": "2017-12-08",
+          "rank": 47,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "大众点评 - 吃喝玩乐指南",
+          "product_id": "ios:351091731",
+          "developer": "Hanhai Information Technology (Shanghai) Co.Ltd",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/52/9e/82529ed2-176c-221f-4db6-fbdb099eda6d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84-%E5%90%83%E5%96%9D%E7%8E%A9%E4%B9%90%E6%8C%87%E5%8D%97/id351091731",
+          "release_date": "2010-01-20",
+          "rank": 48,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "QQ邮箱",
+          "product_id": "ios:473225145",
+          "developer": "Tencent Technology (Shenzhen) Company Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/cd/ae/42cdae00-c513-0915-1654-e70adc94201f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/qq%E9%82%AE%E7%AE%B1/id473225145",
+          "release_date": "2011-10-24",
+          "rank": 49,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        },
+        {
+          "name": "腾讯视频-《雪中悍刀行》独播",
+          "product_id": "ios:458318329",
+          "developer": "Tencent Technology (Shenzhen) Company Limited",
+          "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/aa/50/35aa50bd-6472-0c47-0617-f5e724cdd90a/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+          "store_url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91-%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C-%E7%8B%AC%E6%92%AD/id458318329",
+          "release_date": "2011-09-09",
+          "rank": 50,
+          "region": "CN",
+          "chart": "apps top-free",
+          "source_url": "https://rss.applemarketingtools.com/api/v2/cn/apps/top-free/50/apps.json"
+        }
+      ]
+    },
+    "apple_cn_games": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    },
+    "hf_models": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "likes": 3742,
+          "downloads": 90338,
+          "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Qwen/Qwen4-35B-A3B",
+          "likes": 10504,
+          "downloads": 403520,
+          "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "signal": "API trending response"
+        },
+        {
+          "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "likes": 1333,
+          "downloads": 6081,
+          "source_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ACE-Music/ACE-Music-V1-Flash",
+          "likes": 1110,
+          "downloads": 9944,
+          "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "signal": "API trending response"
+        },
+        {
+          "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "likes": 4211,
+          "downloads": 14535156,
+          "source_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "likes": 2456,
+          "downloads": 5775642,
+          "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "unsloth/Qwen4-35B-A3B-GGUF",
+          "likes": 4274,
+          "downloads": 36286946,
+          "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ukisai/Swift-Qwen4-35B-A3B",
+          "likes": 680,
+          "downloads": 6181,
+          "source_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+          "signal": "API trending response"
+        },
+        {
+          "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "likes": 483,
+          "downloads": 1840,
+          "source_url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "signal": "API trending response"
+        },
+        {
+          "name": "LoyalAI/loyal-6gb",
+          "likes": 465,
+          "downloads": 147378,
+          "source_url": "https://huggingface.co/LoyalAI/loyal-6gb",
+          "signal": "API trending response"
+        },
+        {
+          "name": "thinkingmachines/Inkling-2-Mini-Base",
+          "likes": 534,
+          "downloads": 10130,
+          "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "likes": 1267,
+          "downloads": 451787,
+          "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "likes": 16169,
+          "downloads": 3367235,
+          "source_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Cloudflare/clef-2",
+          "likes": 497,
+          "downloads": 3886,
+          "source_url": "https://huggingface.co/Cloudflare/clef-2",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ideogram-ai/Ideogram-4.6-dev",
+          "likes": 1350,
+          "downloads": 9515,
+          "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "signal": "API trending response"
+        },
+        {
+          "name": "apple/FLiTo",
+          "likes": 355,
+          "downloads": 0,
+          "source_url": "https://huggingface.co/apple/FLiTo",
+          "signal": "API trending response"
+        },
+        {
+          "name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "likes": 408,
+          "downloads": 1274213,
+          "source_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "likes": 580,
+          "downloads": 6131,
+          "source_url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "signal": "API trending response"
+        },
+        {
+          "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "likes": 440,
+          "downloads": 378110,
+          "source_url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "SteelmanLabs/Dexter-1-0.8B",
+          "likes": 617,
+          "downloads": 4101,
+          "source_url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+          "signal": "API trending response"
+        },
+        {
+          "name": "fishaudio/realtime1-mini-thinker",
+          "likes": 340,
+          "downloads": 1647,
+          "source_url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+          "signal": "API trending response"
+        },
+        {
+          "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "likes": 498,
+          "downloads": 357581,
+          "source_url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "likes": 1510,
+          "downloads": 8330856,
+          "source_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Sandflow/dust-research-v1-9b",
+          "likes": 300,
+          "downloads": 2291,
+          "source_url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Nanbeige/Nanbeige4.3-3B",
+          "likes": 1679,
+          "downloads": 19732,
+          "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "likes": 356,
+          "downloads": 422351,
+          "source_url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "likes": 275,
+          "downloads": 2800,
+          "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "likes": 362,
+          "downloads": 221095,
+          "source_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "likes": 3474,
+          "downloads": 52133,
+          "source_url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "signal": "API trending response"
+        },
+        {
+          "name": "strata-engine/Qwen4-35B-A3B-Strata",
+          "likes": 1227,
+          "downloads": 2322089,
+          "source_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+          "signal": "API trending response"
+        }
+      ]
+    },
+    "hf_spaces": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "harness-hub/harness-leaderboard",
+          "likes": 911,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ACE-Music/ACE-Music-V1-Flash",
+          "likes": 103,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+          "signal": "API trending response"
+        },
+        {
+          "name": "hugging-apps/bfs-best-face-swap",
+          "likes": 1403,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Lakonik/pi-H3",
+          "likes": 558,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+          "signal": "API trending response"
+        },
+        {
+          "name": "MiniMaxAI/minimax-h3-image",
+          "likes": 683,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+          "likes": 87,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Daankular/qwen-image-2.1-uncensored-aio-loras",
+          "likes": 369,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
+          "signal": "API trending response"
+        },
+        {
+          "name": "ideogram-ai/ideogram-4.6",
+          "likes": 105,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+          "signal": "API trending response"
+        },
+        {
+          "name": "CohereLabs/cohere-transcribe-2.0",
+          "likes": 181,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+          "signal": "API trending response"
+        },
+        {
+          "name": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+          "likes": 474,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Amazon-FAR/Ora",
+          "likes": 41,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Amazon-FAR/Ora",
+          "signal": "API trending response"
+        },
+        {
+          "name": "HuggingFaceTB/smol-training-playbook",
+          "likes": 3475,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Poij3012/Myspace",
+          "likes": 51,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Poij3012/Myspace",
+          "signal": "API trending response"
+        },
+        {
+          "name": "baidu/Unlimited-SVG",
+          "likes": 341,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+          "signal": "API trending response"
+        },
+        {
+          "name": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+          "likes": 4037,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+          "signal": "API trending response"
+        },
+        {
+          "name": "FrameAI4687/Omni-Video-Factory",
+          "likes": 1797,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/FrameAI4687/Omni-Video-Factory",
+          "signal": "API trending response"
+        },
+        {
+          "name": "facebook/grog3d",
+          "likes": 55,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/facebook/grog3d",
+          "signal": "API trending response"
+        },
+        {
+          "name": "KingNish/Chotu-TTS",
+          "likes": 33,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/KingNish/Chotu-TTS",
+          "signal": "API trending response"
+        },
+        {
+          "name": "AST-1320/Qwen-2511-Plus-Flux.2-klein",
+          "likes": 521,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein",
+          "signal": "API trending response"
+        },
+        {
+          "name": "webgpu-kernels/diffusers.js",
+          "likes": 32,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+          "signal": "API trending response"
+        },
+        {
+          "name": "AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+          "likes": 101,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+          "signal": "API trending response"
+        },
+        {
+          "name": "selfit-camera/Omni-Image-Editor",
+          "likes": 3058,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor",
+          "signal": "API trending response"
+        },
+        {
+          "name": "prashant-AI-ML/Wan-2.2-pro-Superb",
+          "likes": 170,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/prashant-AI-ML/Wan-2.2-pro-Superb",
+          "signal": "API trending response"
+        },
+        {
+          "name": "KSYJA/Minimax-H3-4STEP-DMAD",
+          "likes": 120,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/KSYJA/Minimax-H3-4STEP-DMAD",
+          "signal": "API trending response"
+        },
+        {
+          "name": "webml-community/Qwen4-WebGPU",
+          "likes": 140,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+          "signal": "API trending response"
+        },
+        {
+          "name": "tencent/Hunyuan3D-2.1",
+          "likes": 2534,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/tencent/Hunyuan3D-2.1",
+          "signal": "API trending response"
+        },
+        {
+          "name": "weikaih/BLIP-3D",
+          "likes": 36,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/weikaih/BLIP-3D",
+          "signal": "API trending response"
+        },
+        {
+          "name": "townbox/FLiTo",
+          "likes": 24,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/townbox/FLiTo",
+          "signal": "API trending response"
+        },
+        {
+          "name": "KSYJA/Ksyjawan-2.2-REF",
+          "likes": 57,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/KSYJA/Ksyjawan-2.2-REF",
+          "signal": "API trending response"
+        },
+        {
+          "name": "Pablo2815/H3EROS",
+          "likes": 263,
+          "downloads": null,
+          "source_url": "https://huggingface.co/spaces/Pablo2815/H3EROS",
+          "signal": "API trending response"
+        }
+      ]
+    },
+    "hackernews": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+          "post_id": 50954255,
+          "score": 3,
+          "comments": 0,
+          "published_unix": 1797613930,
+          "source_url": "https://news.ycombinator.com/item?id=50954255"
+        },
+        {
+          "name": "Show HN: Formal Verification for TypeScript",
+          "post_id": 50954111,
+          "score": 3,
+          "comments": 1,
+          "published_unix": 1797613388,
+          "source_url": "https://news.ycombinator.com/item?id=50954111"
+        },
+        {
+          "name": "Show HN: Quill – drafts the recap, SOW and deck from your client calls",
+          "post_id": 50954099,
+          "score": 2,
+          "comments": 0,
+          "published_unix": 1797613361,
+          "source_url": "https://news.ycombinator.com/item?id=50954099"
+        },
+        {
+          "name": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+          "post_id": 50948678,
+          "score": 40,
+          "comments": 34,
+          "published_unix": 1797583700,
+          "source_url": "https://news.ycombinator.com/item?id=50948678"
+        },
+        {
+          "name": "Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4",
+          "post_id": 50953918,
+          "score": 4,
+          "comments": 0,
+          "published_unix": 1797612770,
+          "source_url": "https://news.ycombinator.com/item?id=50953918"
+        },
+        {
+          "name": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+          "post_id": 50953660,
+          "score": 2,
+          "comments": 0,
+          "published_unix": 1797611892,
+          "source_url": "https://news.ycombinator.com/item?id=50953660"
+        },
+        {
+          "name": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "post_id": 50941287,
+          "score": 59,
+          "comments": 22,
+          "published_unix": 1797536130,
+          "source_url": "https://news.ycombinator.com/item?id=50941287"
+        },
+        {
+          "name": "Show HN: Coffee is for closers\" simulated holiday light show",
+          "post_id": 50952728,
+          "score": 4,
+          "comments": 0,
+          "published_unix": 1797607622,
+          "source_url": "https://news.ycombinator.com/item?id=50952728"
+        },
+        {
+          "name": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+          "post_id": 50944081,
+          "score": 75,
+          "comments": 29,
+          "published_unix": 1797547575,
+          "source_url": "https://news.ycombinator.com/item?id=50944081"
+        },
+        {
+          "name": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+          "post_id": 50943885,
+          "score": 77,
+          "comments": 14,
+          "published_unix": 1797546617,
+          "source_url": "https://news.ycombinator.com/item?id=50943885"
+        },
+        {
+          "name": "Show HN: Which way should your coffee lid hole point?",
+          "post_id": 50952125,
+          "score": 4,
+          "comments": 0,
+          "published_unix": 1797604905,
+          "source_url": "https://news.ycombinator.com/item?id=50952125"
+        },
+        {
+          "name": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+          "post_id": 50948957,
+          "score": 12,
+          "comments": 3,
+          "published_unix": 1797585755,
+          "source_url": "https://news.ycombinator.com/item?id=50948957"
+        },
+        {
+          "name": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+          "post_id": 50936289,
+          "score": 62,
+          "comments": 19,
+          "published_unix": 1797517876,
+          "source_url": "https://news.ycombinator.com/item?id=50936289"
+        },
+        {
+          "name": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+          "post_id": 50936869,
+          "score": 31,
+          "comments": 3,
+          "published_unix": 1797520085,
+          "source_url": "https://news.ycombinator.com/item?id=50936869"
+        },
+        {
+          "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "post_id": 50927560,
+          "score": 498,
+          "comments": 150,
+          "published_unix": 1797462145,
+          "source_url": "https://news.ycombinator.com/item?id=50927560"
+        },
+        {
+          "name": "Show HN: Dotplane, SQL editor with built-in data analysis",
+          "post_id": 50944071,
+          "score": 14,
+          "comments": 12,
+          "published_unix": 1797547521,
+          "source_url": "https://news.ycombinator.com/item?id=50944071"
+        },
+        {
+          "name": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+          "post_id": 50939675,
+          "score": 18,
+          "comments": 6,
+          "published_unix": 1797530276,
+          "source_url": "https://news.ycombinator.com/item?id=50939675"
+        },
+        {
+          "name": "Show HN: Dedalus Machines – Putting the E back in EC2",
+          "post_id": 50905886,
+          "score": 129,
+          "comments": 62,
+          "published_unix": 1797347439,
+          "source_url": "https://news.ycombinator.com/item?id=50905886"
+        },
+        {
+          "name": "Show HN: FusionAuth Experimental Agent Sandbox",
+          "post_id": 50946743,
+          "score": 4,
+          "comments": 0,
+          "published_unix": 1797565871,
+          "source_url": "https://news.ycombinator.com/item?id=50946743"
+        },
+        {
+          "name": "Show HN: A relief map you can pour water on",
+          "post_id": 50924255,
+          "score": 97,
+          "comments": 17,
+          "published_unix": 1797447669,
+          "source_url": "https://news.ycombinator.com/item?id=50924255"
+        },
+        {
+          "name": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+          "post_id": 50906026,
+          "score": 201,
+          "comments": 60,
+          "published_unix": 1797348110,
+          "source_url": "https://news.ycombinator.com/item?id=50906026"
+        },
+        {
+          "name": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "post_id": 50914988,
+          "score": 124,
+          "comments": 34,
+          "published_unix": 1797396223,
+          "source_url": "https://news.ycombinator.com/item?id=50914988"
+        },
+        {
+          "name": "Show HN: While We Were Scrolling – what you loose due to doomscrolling",
+          "post_id": 50947888,
+          "score": 2,
+          "comments": 0,
+          "published_unix": 1797577230,
+          "source_url": "https://news.ycombinator.com/item?id=50947888"
+        },
+        {
+          "name": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+          "post_id": 50945873,
+          "score": 5,
+          "comments": 1,
+          "published_unix": 1797558483,
+          "source_url": "https://news.ycombinator.com/item?id=50945873"
+        },
+        {
+          "name": "Show HN: Grad – open-source post-training stack for developers",
+          "post_id": 50893397,
+          "score": 231,
+          "comments": 29,
+          "published_unix": 1797269106,
+          "source_url": "https://news.ycombinator.com/item?id=50893397"
+        },
+        {
+          "name": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+          "post_id": 50947108,
+          "score": 5,
+          "comments": 0,
+          "published_unix": 1797569330,
+          "source_url": "https://news.ycombinator.com/item?id=50947108"
+        },
+        {
+          "name": "Show HN: A better open-source alternative of Readwise",
+          "post_id": 50944265,
+          "score": 5,
+          "comments": 1,
+          "published_unix": 1797548454,
+          "source_url": "https://news.ycombinator.com/item?id=50944265"
+        },
+        {
+          "name": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+          "post_id": 50946942,
+          "score": 6,
+          "comments": 0,
+          "published_unix": 1797567746,
+          "source_url": "https://news.ycombinator.com/item?id=50946942"
+        },
+        {
+          "name": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+          "post_id": 50946815,
+          "score": 11,
+          "comments": 3,
+          "published_unix": 1797566527,
+          "source_url": "https://news.ycombinator.com/item?id=50946815"
+        },
+        {
+          "name": "Show HN: Turn your photo into a Lego Minifig parts list you can order",
+          "post_id": 50938160,
+          "score": 6,
+          "comments": 1,
+          "published_unix": 1797524495,
+          "source_url": "https://news.ycombinator.com/item?id=50938160"
+        }
+      ]
+    },
+    "hackernews_ask": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "Ask HN: What is the point of LICENCE in AI age?",
+          "post_id": 50954030,
+          "score": 29,
+          "comments": 21,
+          "published_unix": 1797613172,
+          "source_url": "https://news.ycombinator.com/item?id=50954030"
+        },
+        {
+          "name": "Ask HN: Should HN have its own /meet page?",
+          "post_id": 50950472,
+          "score": 213,
+          "comments": 105,
+          "published_unix": 1797596718,
+          "source_url": "https://news.ycombinator.com/item?id=50950472"
+        },
+        {
+          "name": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "post_id": 50936177,
+          "score": 751,
+          "comments": 311,
+          "published_unix": 1797517481,
+          "source_url": "https://news.ycombinator.com/item?id=50936177"
+        },
+        {
+          "name": "LOL – Latest DeepSeek tried to 'grap' my codebase",
+          "post_id": 50954715,
+          "score": 2,
+          "comments": 0,
+          "published_unix": 1797615739,
+          "source_url": "https://news.ycombinator.com/item?id=50954715"
+        },
+        {
+          "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "post_id": 50927980,
+          "score": 2480,
+          "comments": 1066,
+          "published_unix": 1797464686,
+          "source_url": "https://news.ycombinator.com/item?id=50927980"
+        },
+        {
+          "name": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+          "post_id": 50933107,
+          "score": 745,
+          "comments": 348,
+          "published_unix": 1797499092,
+          "source_url": "https://news.ycombinator.com/item?id=50933107"
+        },
+        {
+          "name": "Ask HN: How should I securely shred documents now?",
+          "post_id": 50939678,
+          "score": 48,
+          "comments": 131,
+          "published_unix": 1797530291,
+          "source_url": "https://news.ycombinator.com/item?id=50939678"
+        },
+        {
+          "name": "Ask HN: Do you notice any change in the quality of software around you?",
+          "post_id": 50934336,
+          "score": 62,
+          "comments": 107,
+          "published_unix": 1797507863,
+          "source_url": "https://news.ycombinator.com/item?id=50934336"
+        },
+        {
+          "name": "Gemini Helium Is Out",
+          "post_id": 50953072,
+          "score": 5,
+          "comments": 1,
+          "published_unix": 1797609307,
+          "source_url": "https://news.ycombinator.com/item?id=50953072"
+        },
+        {
+          "name": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+          "post_id": 50936068,
+          "score": 126,
+          "comments": 39,
+          "published_unix": 1797517093,
+          "source_url": "https://news.ycombinator.com/item?id=50936068"
+        },
+        {
+          "name": "Ask HN: How is everyone safeguarding their finances?",
+          "post_id": 50952282,
+          "score": 3,
+          "comments": 3,
+          "published_unix": 1797605497,
+          "source_url": "https://news.ycombinator.com/item?id=50952282"
+        },
+        {
+          "name": "Ask HN: If you could put the AI genie back in the bottle would you?",
+          "post_id": 50953552,
+          "score": 5,
+          "comments": 11,
+          "published_unix": 1797611454,
+          "source_url": "https://news.ycombinator.com/item?id=50953552"
+        },
+        {
+          "name": "Ask HN: What diagrams are good for TUI?",
+          "post_id": 50947345,
+          "score": 10,
+          "comments": 4,
+          "published_unix": 1797571663,
+          "source_url": "https://news.ycombinator.com/item?id=50947345"
+        },
+        {
+          "name": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+          "post_id": 50933620,
+          "score": 214,
+          "comments": 269,
+          "published_unix": 1797502790,
+          "source_url": "https://news.ycombinator.com/item?id=50933620"
+        },
+        {
+          "name": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "post_id": 50908326,
+          "score": 428,
+          "comments": 342,
+          "published_unix": 1797357729,
+          "source_url": "https://news.ycombinator.com/item?id=50908326"
+        },
+        {
+          "name": "I don't want your Claude output",
+          "post_id": 50927814,
+          "score": 1874,
+          "comments": 829,
+          "published_unix": 1797463720,
+          "source_url": "https://news.ycombinator.com/item?id=50927814"
+        },
+        {
+          "name": "Tell HN: Reddit seems to have dropped the multireddit feature?",
+          "post_id": 50953524,
+          "score": 2,
+          "comments": 1,
+          "published_unix": 1797611314,
+          "source_url": "https://news.ycombinator.com/item?id=50953524"
+        },
+        {
+          "name": "Ask HN: Intentional Typos on HN?",
+          "post_id": 50953555,
+          "score": 16,
+          "comments": 44,
+          "published_unix": 1797611464,
+          "source_url": "https://news.ycombinator.com/item?id=50953555"
+        },
+        {
+          "name": "Ask HN: How do I stop getting dumber",
+          "post_id": 50906074,
+          "score": 677,
+          "comments": 467,
+          "published_unix": 1797348374,
+          "source_url": "https://news.ycombinator.com/item?id=50906074"
+        },
+        {
+          "name": "Ask HN: A 3D demo with a Christmas market",
+          "post_id": 50948960,
+          "score": 2,
+          "comments": 0,
+          "published_unix": 1797585776,
+          "source_url": "https://news.ycombinator.com/item?id=50948960"
+        },
+        {
+          "name": "The why of Bill C-22",
+          "post_id": 50948887,
+          "score": 3,
+          "comments": 1,
+          "published_unix": 1797585276,
+          "source_url": "https://news.ycombinator.com/item?id=50948887"
+        },
+        {
+          "name": "Ask HN: Is Hacker News getting slower?",
+          "post_id": 50910683,
+          "score": 287,
+          "comments": 152,
+          "published_unix": 1797368563,
+          "source_url": "https://news.ycombinator.com/item?id=50910683"
+        },
+        {
+          "name": "Ask HN: The Google lockout horror show continues. What's the answer?",
+          "post_id": 50941756,
+          "score": 8,
+          "comments": 10,
+          "published_unix": 1797538000,
+          "source_url": "https://news.ycombinator.com/item?id=50941756"
+        },
+        {
+          "name": "Ask HN: What should one do to take back the control of his life?",
+          "post_id": 50934887,
+          "score": 13,
+          "comments": 23,
+          "published_unix": 1797511255,
+          "source_url": "https://news.ycombinator.com/item?id=50934887"
+        },
+        {
+          "name": "Ask HN: Is the mood tense?",
+          "post_id": 50914832,
+          "score": 112,
+          "comments": 131,
+          "published_unix": 1797394838,
+          "source_url": "https://news.ycombinator.com/item?id=50914832"
+        },
+        {
+          "name": "Ask HN: How do you deal with AI anxiety?",
+          "post_id": 50890747,
+          "score": 685,
+          "comments": 770,
+          "published_unix": 1797259812,
+          "source_url": "https://news.ycombinator.com/item?id=50890747"
+        },
+        {
+          "name": "Ask HN: Prepping?",
+          "post_id": 50947176,
+          "score": 4,
+          "comments": 7,
+          "published_unix": 1797569944,
+          "source_url": "https://news.ycombinator.com/item?id=50947176"
+        },
+        {
+          "name": "Halucination is still golden in SOTA LLMs",
+          "post_id": 50947039,
+          "score": 3,
+          "comments": 1,
+          "published_unix": 1797568673,
+          "source_url": "https://news.ycombinator.com/item?id=50947039"
+        },
+        {
+          "name": "NBC's \"Peacock\" Streaming Service Still Doesn't Support Linux (6 Years Later)",
+          "post_id": 50930350,
+          "score": 12,
+          "comments": 5,
+          "published_unix": 1797478949,
+          "source_url": "https://news.ycombinator.com/item?id=50930350"
+        },
+        {
+          "name": "What job is there even for me?",
+          "post_id": 50919835,
+          "score": 21,
+          "comments": 21,
+          "published_unix": 1797429881,
+          "source_url": "https://news.ycombinator.com/item?id=50919835"
+        }
+      ]
+    },
+    "harmony": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "今日下载量最高\n        \n            \n            \n                小艺输入法\n                轻松输入，让表达更简单！\n            \n            1亿\n        \n        统计日期 2026-12-18 · 累计下载量",
+          "source_url": "https://fangzhou.club/apps/com.huawei.hmos.inputmethod",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "西藏银行",
+          "source_url": "https://fangzhou.club/apps/com.ionicframework.xzbank.per.har",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "凝神番茄钟",
+          "source_url": "https://fangzhou.club/apps/com.yela.focus",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "未吾音乐",
+          "source_url": "https://fangzhou.club/apps/com.voper.music.hm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "万象匣",
+          "source_url": "https://fangzhou.club/apps/com.omnibox.toolbox",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "一帧一页",
+          "source_url": "https://fangzhou.club/apps/com.shiye.folio",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "夜咳记",
+          "source_url": "https://fangzhou.club/apps/com.huichengjia.nightcough",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "课知课行",
+          "source_url": "https://fangzhou.club/apps/com.jueshenggujin.keke.app",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "重要日期备忘",
+          "source_url": "https://fangzhou.club/apps/com.countdownDayHarmony.chinese",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "乐读课堂",
+          "source_url": "https://fangzhou.club/apps/com.yixing.seniorschool",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "记账搭子",
+          "source_url": "https://fangzhou.club/apps/com.sizhongyuan.subledger",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "世界语输入法",
+          "source_url": "https://fangzhou.club/apps/com.lukas.dianshui",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "萝卜满印相机",
+          "source_url": "https://fangzhou.club/apps/cn.openwu.manyincamera",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "奇迹：新纪元",
+          "source_url": "https://fangzhou.club/apps/com.tanwan.qjxjyly.hos.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "植物大战僵尸2",
+          "source_url": "https://fangzhou.club/apps/com.popcap.pvz2cthdharmony",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "跳舞的线",
+          "source_url": "https://fangzhou.club/apps/com.dancingline.hm.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "无尽保卫战",
+          "source_url": "https://fangzhou.club/apps/com.zm.wjbwzhm.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "异人之下",
+          "source_url": "https://fangzhou.club/apps/com.tencent.uc.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "英雄无限火力",
+          "source_url": "https://fangzhou.club/apps/com.hmyd.ylvrek.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "决战城池",
+          "source_url": "https://fangzhou.club/apps/com.jzcc.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "战地模拟生存",
+          "source_url": "https://fangzhou.club/apps/com.ywgame.zdmnsc_hm.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "981金蟾捕鱼",
+          "source_url": "https://fangzhou.club/apps/com.by.jcbyhm981.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "火柴城市猎车英雄",
+          "source_url": "https://fangzhou.club/apps/com.sjf.hccslcyx.app.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "樱花男女向前冲",
+          "source_url": "https://fangzhou.club/apps/com.zygame.yhnvxqc_hm.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "动物战争模拟器",
+          "source_url": "https://fangzhou.club/apps/com.game.anideersim_hm.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "PDFer",
+          "source_url": "https://fangzhou.club/apps/com.ctc.pdfer",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "1\n                \n                \n                    微信\n                    微信，是一个生活方式。\n                \n                9,763.1万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.wechat",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "2\n                \n                \n                    卓易通\n                    应用随心下载，畅享精彩数字生活\n                \n                9,695.4万",
+          "source_url": "https://fangzhou.club/apps/com.droi.tong",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "3\n                \n                \n                    抖音\n                    记录美好生活\n                \n                9,581.5万",
+          "source_url": "https://fangzhou.club/apps/com.ss.hm.ugc.aweme",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "4\n                \n                \n                    支付宝\n                    支付宝-你的AI生活伙伴\n                \n                9,027.2万",
+          "source_url": "https://fangzhou.club/apps/com.alipay.mobile.client",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "5\n                \n                \n                    淘宝-万能的淘宝！\n                    购物·外卖·旅行上淘宝，天天有优惠\n                \n                8,723.7万",
+          "source_url": "https://fangzhou.club/apps/com.taobao.taobao4hmos",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "6\n                \n                \n                    WPS移动版\n                    移动办公，更快更轻松\n                \n                8,670.6万",
+          "source_url": "https://fangzhou.club/apps/cn.wps.mobileoffice.hap",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "7\n                \n                \n                    京东\n                    京东-又好又便宜\n                \n                8,430.4万",
+          "source_url": "https://fangzhou.club/apps/com.jd.hm.mall",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "8\n                \n                \n                    小红书\n                    你的生活兴趣社区\n                \n                8,283.7万",
+          "source_url": "https://fangzhou.club/apps/com.xingin.xhs_hos",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "9\n                \n                \n                    高德地图\n                    低价预订酒店门票，吃住游用高德\n                \n                8,172.1万",
+          "source_url": "https://fangzhou.club/apps/com.amap.hmapp",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "10\n                \n                \n                    拼多多\n                    拼着买，才便宜\n                \n                8,139.8万",
+          "source_url": "https://fangzhou.club/apps/com.xunmeng.pinduoduo.hos",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "1\n                \n                \n                    王者荣耀\n                    王者荣耀新赛季【月照长安】现已上线\n                \n                2,279.8万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.tmgp.sgame.hw",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "2\n                \n                \n                    和平精英\n                    腾讯正版战术竞技手游\n                \n                1,434.8万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.tmgp.pubgmhd.hw",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "3\n                \n                \n                    开心消消乐\n                    消除烦恼，开心一下！\n                \n                1,390.7万",
+          "source_url": "https://fangzhou.club/apps/com.happyelements.OhosAnimal",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "4\n                \n                \n                    三角洲行动\n                    新一代战术射击品质标杆\n                \n                941.1万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.tmgp.dfm.hw",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "5\n                \n                \n                    金铲铲之战\n                    英雄联盟云顶之弈正版授权手游\n                \n                552.9万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.jkchess.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "6\n                \n                \n                    欢乐斗地主\n                    打牌、种田、偷菜、找搭子，超上头~\n                \n                442.2万",
+          "source_url": "https://fangzhou.club/apps/com.qqgame.hlddz.huawei",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "7\n                \n                \n                    地铁跑酷\n                    冰天雪地，冻不住想要跑酷的心\n                \n                392.4万",
+          "source_url": "https://fangzhou.club/apps/com.kiloo.subwaysurf.huaweihm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "8\n                \n                \n                    迷你世界\n                    这个冬天，一起堆雪人吧\n                \n                391.8万",
+          "source_url": "https://fangzhou.club/apps/com.minitech.miniworld.hm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "9\n                \n                \n                    贪吃蛇大作战\n                    不玩蛇你胆子真是肥嘟嘟\n                \n                315.6万",
+          "source_url": "https://fangzhou.club/apps/com.wepie.snake.huawei.ohm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "10\n                \n                \n                    英雄联盟手游\n                    聚光时刻 S23赛季\n                \n                306.6万",
+          "source_url": "https://fangzhou.club/apps/com.tencent.lolm.hw",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "1\n                \n                \n                    研途考研\n                    考研院校专业及公共课学习平台\n                \n                2小时前",
+          "source_url": "https://fangzhou.club/apps/com.yantu.viphm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "2\n                \n                \n                    轻星地球\n                    离线地图浏览，无需联网\n                \n                2小时前",
+          "source_url": "https://fangzhou.club/apps/com.starearth.app",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "3\n                \n                \n                    量子密信\n                    安全与效率兼顾的量子安全办公平台\n                \n                2小时前",
+          "source_url": "https://fangzhou.club/apps/com.ctq.qmchat_h",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "4\n                \n                \n                    龙易查\n                    全球企业工商信息股权风险查询\n                \n                2小时前",
+          "source_url": "https://fangzhou.club/apps/com.dnbcha.longyicha",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "5\n                \n                \n                    百度地图\n                    车道级导航、查地点路线就用百度地图\n                \n                2小时前",
+          "source_url": "https://fangzhou.club/apps/com.baidu.hmmap",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "6\n                \n                \n                    iOffice MX\n                    iOfficeMX\n                \n                3小时前",
+          "source_url": "https://fangzhou.club/apps/com.hongfan.iofficem10",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "7\n                \n                \n                    讯飞小雅\n                    一款集成教师学生教学的智能助手\n                \n                3小时前",
+          "source_url": "https://fangzhou.club/apps/com.fifedu.xiaoya.hm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "8\n                \n                \n                    轻星混音\n                    WAV/FLAC 混音，DJ 过渡\n                \n                3小时前",
+          "source_url": "https://fangzhou.club/apps/com.starmix.app",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "9\n                \n                \n                    天气预报Mini版\n                    长辈常用的生活助手\n                \n                3小时前",
+          "source_url": "https://fangzhou.club/apps/com.bianchuang.yubaodazhm",
+          "signal": "directory link, not rank"
+        },
+        {
+          "name": "10\n                \n                \n                    风味美食街\n                    丰富有趣的美食烹饪和餐厅经营游戏\n                \n                3小时前",
+          "source_url": "https://fangzhou.club/apps/com.my.cooking.chef.kitchen.craze.fever",
+          "signal": "directory link, not rank"
+        }
+      ]
+    },
+    "android": {
+      "status": "ok",
+      "records": [
+        {
+          "name": "Muse from Meta",
+          "product_id": "android:com.facebook.aura",
+          "store_url": "https://play.google.com/store/apps/details?id=com.facebook.aura",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "ChatGPT",
+          "product_id": "android:com.openai.chatgpt",
+          "store_url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Settings Home",
+          "product_id": "android:com.eet.settings.launcher",
+          "store_url": "https://play.google.com/store/apps/details?id=com.eet.settings.launcher",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "WhatsApp",
+          "product_id": "android:com.whatsapp",
+          "store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "T-Life",
+          "product_id": "android:com.tmobile.tuesdays",
+          "store_url": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "TikTok - Videos, Shop & LIVE",
+          "product_id": "android:com.zhiliaoapp.musically",
+          "store_url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "TikTok Pro - Events",
+          "product_id": "android:com.ss.android.ugc.tiktok.pro",
+          "store_url": "https://play.google.com/store/apps/details?id=com.ss.android.ugc.tiktok.pro",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Playout: Earn Money",
+          "product_id": "android:io.playout",
+          "store_url": "https://play.google.com/store/apps/details?id=io.playout",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "FreeDrama: Short Drama & Reels",
+          "product_id": "android:com.drama.free",
+          "store_url": "https://play.google.com/store/apps/details?id=com.drama.free",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Shop: Track, Pay, Discover",
+          "product_id": "android:com.shopify.arrive",
+          "store_url": "https://play.google.com/store/apps/details?id=com.shopify.arrive",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Trump Accounts: Official App",
+          "product_id": "android:gov.trumpaccounts.goldeneagle",
+          "store_url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "PineDrama - Short Dramas",
+          "product_id": "android:com.ss.android.ttmd.video",
+          "store_url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Instagram",
+          "product_id": "android:com.instagram.android",
+          "store_url": "https://play.google.com/store/apps/details?id=com.instagram.android",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "CapCut - Video Editor",
+          "product_id": "android:com.lemon.lvoverseas",
+          "store_url": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "X",
+          "product_id": "android:com.twitter.android",
+          "store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "BlinkDrama - HD Short Dramas",
+          "product_id": "android:com.blink.drama.player",
+          "store_url": "https://play.google.com/store/apps/details?id=com.blink.drama.player",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Facebook",
+          "product_id": "android:com.facebook.katana",
+          "store_url": "https://play.google.com/store/apps/details?id=com.facebook.katana",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Reddit",
+          "product_id": "android:com.reddit.frontpage",
+          "store_url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "CoinScope: AI Identifier",
+          "product_id": "android:com.identify.track.coinscope",
+          "store_url": "https://play.google.com/store/apps/details?id=com.identify.track.coinscope",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Health100",
+          "product_id": "android:com.health100.launchers",
+          "store_url": "https://play.google.com/store/apps/details?id=com.health100.launchers",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Temu: Shop Like a Billionaire",
+          "product_id": "android:com.einnovation.temu",
+          "store_url": "https://play.google.com/store/apps/details?id=com.einnovation.temu",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Vinted: Shop & sell pre-loved",
+          "product_id": "android:fr.vinted",
+          "store_url": "https://play.google.com/store/apps/details?id=fr.vinted",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Claude by Anthropic",
+          "product_id": "android:com.anthropic.claude",
+          "store_url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Messenger",
+          "product_id": "android:com.facebook.orca",
+          "store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Snapchat",
+          "product_id": "android:com.snapchat.android",
+          "store_url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Telegram",
+          "product_id": "android:org.telegram.messenger",
+          "store_url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Walmart: Shopping & Savings",
+          "product_id": "android:com.walmart.android",
+          "store_url": "https://play.google.com/store/apps/details?id=com.walmart.android",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Cash App",
+          "product_id": "android:com.squareup.cash",
+          "store_url": "https://play.google.com/store/apps/details?id=com.squareup.cash",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "ReelShort - Stream Drama & TV",
+          "product_id": "android:com.newleaf.app.android.victor",
+          "store_url": "https://play.google.com/store/apps/details?id=com.newleaf.app.android.victor",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "OnePay – Mobile Banking",
+          "product_id": "android:com.onefinance.one",
+          "store_url": "https://play.google.com/store/apps/details?id=com.onefinance.one",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "PayPal - Pay, Send, Save",
+          "product_id": "android:com.paypal.android.p2pmobile",
+          "store_url": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Whatnot: Shop, Sell, Connect",
+          "product_id": "android:com.whatnot_mobile",
+          "store_url": "https://play.google.com/store/apps/details?id=com.whatnot_mobile",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Microsoft Authenticator",
+          "product_id": "android:com.azure.authenticator",
+          "store_url": "https://play.google.com/store/apps/details?id=com.azure.authenticator",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Tubi: Free Movies & Live TV",
+          "product_id": "android:com.tubitv",
+          "store_url": "https://play.google.com/store/apps/details?id=com.tubitv",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Google Gemini",
+          "product_id": "android:com.google.android.apps.bard",
+          "store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "TikTok Lite - Faster TikTok",
+          "product_id": "android:com.tiktok.lite.go",
+          "store_url": "https://play.google.com/store/apps/details?id=com.tiktok.lite.go",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Unlocked: Get Paid",
+          "product_id": "android:io.unlo",
+          "store_url": "https://play.google.com/store/apps/details?id=io.unlo",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Kalshi: Trade Sports & Events",
+          "product_id": "android:com.kalshi.mobile",
+          "store_url": "https://play.google.com/store/apps/details?id=com.kalshi.mobile",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Cleanup: Phone Storage Cleaner",
+          "product_id": "android:com.storage.androidcleaner",
+          "store_url": "https://play.google.com/store/apps/details?id=com.storage.androidcleaner",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "DoorDash - Dasher",
+          "product_id": "android:com.doordash.driverapp",
+          "store_url": "https://play.google.com/store/apps/details?id=com.doordash.driverapp",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Spotify: Music and Podcasts",
+          "product_id": "android:com.spotify.music",
+          "store_url": "https://play.google.com/store/apps/details?id=com.spotify.music",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Microsoft Teams",
+          "product_id": "android:com.microsoft.teams",
+          "store_url": "https://play.google.com/store/apps/details?id=com.microsoft.teams",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Life360: Family Safety & GPS",
+          "product_id": "android:com.life360.android.safetymapd",
+          "store_url": "https://play.google.com/store/apps/details?id=com.life360.android.safetymapd",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Discord - Talk, Play, Hang Out",
+          "product_id": "android:com.discord",
+          "store_url": "https://play.google.com/store/apps/details?id=com.discord",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Amazon Shopping",
+          "product_id": "android:com.amazon.mShop.android.shopping",
+          "store_url": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Freecash: Get Rewarded",
+          "product_id": "android:com.freecash.app2",
+          "store_url": "https://play.google.com/store/apps/details?id=com.freecash.app2",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "NetShort - Popular Dramas & TV",
+          "product_id": "android:com.netshort.abroad",
+          "store_url": "https://play.google.com/store/apps/details?id=com.netshort.abroad",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Pinterest",
+          "product_id": "android:com.pinterest",
+          "store_url": "https://play.google.com/store/apps/details?id=com.pinterest",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "Indeed Job Search",
+          "product_id": "android:com.indeed.android.jobsearch",
+          "store_url": "https://play.google.com/store/apps/details?id=com.indeed.android.jobsearch",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        },
+        {
+          "name": "VibeShort: AI Short Dramas",
+          "product_id": "android:com.vibeshort.visualnovel.android",
+          "store_url": "https://play.google.com/store/apps/details?id=com.vibeshort.visualnovel.android",
+          "source_url": "https://www.appbrain.com/stats/google-play-rankings/top_free/application/us",
+          "signal": "AppBrain chart link; rank not asserted"
+        }
+      ]
+    },
+    "reddit_iosapps": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    },
+    "reddit_androidapps": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    },
+    "reddit_SideProject": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    },
+    "reddit_IndieDev": {
+      "status": "unavailable",
+      "reason": "HTTPError"
+    }
+  }
+}
